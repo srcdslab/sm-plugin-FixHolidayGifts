@@ -14,7 +14,7 @@ public Plugin myinfo =
 	name = "FixHolidayGifts",
 	author = ".Rushaway",
 	description = "Stops CS:S holiday gifts from blocking trains, doors and other moving brushes",
-	version = "1.0.1",
+	version = "1.0.2",
 	url = "https://github.com/srcdslab/sm-plugin-FixHolidayGifts"
 };
 
